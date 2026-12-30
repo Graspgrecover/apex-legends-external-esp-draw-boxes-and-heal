@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graspgrecover.github.io/apex-legends-external-esp-draw-boxes-and-heal/sitemap.xml
